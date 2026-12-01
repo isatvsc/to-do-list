@@ -1,92 +1,48 @@
-# vuetify-project
+README
+ · MD
+Vuetify Project
 
-Scaffolded with Vuetify CLI.
+Projeto de estudo feito com Vue 3 e Vuetify, com foco em gerenciamento de tarefas. Ele reúne menu lateral, navegação entre páginas e um menu de ações com confirmação antes de excluir.
 
-## ❗️ Documentation
+Tecnologias
+Vue 3
+Vuetify
+Vue Router
+TypeScript
+Vite
+Funcionalidades
+Menu lateral que abre e fecha pelo botão da barra superior
+Navegação entre páginas (Início, Home e About) usando rotas
+Menu de ações por item (Copiar, Duplicar, Bloquear, Editar e Excluir)
+Janela de confirmação (dialog) ao clicar em "Excluir"
+Como rodar o projeto
 
-- Primary docs: https://vuetifyjs.com/
-- Getting started guide: https://vuetifyjs.com/en/getting-started/installation/
-- Community support: https://community.vuetifyjs.com/
-- Issue tracker: https://issues.vuetifyjs.com/
+Você precisa ter o Node.js instalado.
 
-## 🧱 Stack
-
-- Framework: Vue 3 + Vite
-- UI Library: Vuetify
-- Language: TypeScript
-- Package manager: npm
-
-## 🧭 Start Here
-
-- Main entry: `src/main.ts`
-- Main app component: `src/App.vue`
-- Main styles: `src/styles/`
-- Plugin setup: `src/plugins/`
-
-## 📁 Project Structure
-
-- `src/main.ts` — application entry point
-- `src/App.vue` — root component
-- `src/components/` — reusable Vue components
-- `src/plugins/` — plugin registration and setup
-- `src/styles/` — global styles and theme settings
-- `public/` — static public files
-
-## ✨ Enabled Features
-
-- ESLint
-- Vuetify MCP
-- Pinia
-- Vue Router
-- Tailwind CSS
-
-## 💿 Install
-
-Use your selected package manager (npm) to install dependencies:
-
-```bash
+Clone o repositório:
+bash
+git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+Entre na pasta do projeto:
+bash
+cd NOME-DO-REPOSITORIO
+Instale as dependências:
+bash
 npm install
-```
-
-## 🚀 Quick Start
-
-```bash
-npm install
+Inicie o projeto:
+bash
 npm run dev
-```
-
-## 🏗️ Build
-
-```bash
-npm run build
-```
-
-## 🧪 Available Scripts
-
-- `npm run dev`
-- `npm run build`
-- `npm run preview`
-- `npm run build-only`
-- `npm run type-check`
-- `npm run lint`
-- `npm run lint:fix`
-
-## 🤖 Vuetify MCP Server
-
-This project is configured with the Vuetify Model Context Protocol (MCP) server.
-To install and configure the MCP server for your favorite IDE (Cursor, Trae, Windsurf, VS Code, Claude Desktop, etc.) run:
-
-```bash
-npx -y @vuetify/mcp-cli
-```
-
-This will open an interactive setup wizard to help you connect your AI assistant to the Vuetify ecosystem.
-
-## 💪 Support Vuetify Development
-
-This project uses Vuetify - an MIT licensed Open Source project. We are glad to welcome contributors and any support for ongoing development:
-
-- Contribute to Vuetify and ecosystem projects: https://github.com/vuetifyjs
-- Request enterprise support: https://support.vuetifyjs.com/
-- Sponsor on GitHub: https://github.com/sponsors/vuetifyjs
-- Support on Open Collective: https://opencollective.com/vuetify
+Abra no navegador: http://localhost:3000
+Estrutura de pastas
+src/
+├── components/   # Componentes reutilizáveis (ListTask, TaskMenu, DeleteTask)
+├── pages/        # Páginas do site (index, home, about)
+├── plugins/      # Configurações de plugins (Vuetify)
+├── router/       # Rotas do projeto
+├── stores/       # Estados globais
+├── styles/       # Estilos
+├── App.vue       # Estrutura principal (menu lateral e barra superior)
+└── main.ts       # Ponto de entrada da aplicação
+Próximos passos
+[ ] Fazer o botão "Excluir" do dialog remover a tarefa de verdade
+[ ] Implementar as ações Copiar, Duplicar, Bloquear e Editar
+[ ] Conectar a lista de tarefas a dados reais
