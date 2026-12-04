@@ -21,7 +21,7 @@ O projeto reúne navegação entre páginas, menu lateral, menus de ações por 
   - Excluir
 - [x] Janela de confirmação (_Dialog_) ao selecionar a opção "Excluir".
 - [x] Remoção de tarefas após confirmação.
-- [x] Implementação das ações Copiar, Duplicar, Bloquear e Editar.
+- [x] Implementação das ações Deletar e Editar.
 - [x] Integração da lista de tarefas com dados reais.
 
 ## Como executar o projeto
