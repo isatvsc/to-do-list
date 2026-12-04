@@ -18,7 +18,7 @@
             min-width="240"
             prepend-gap="12"
           >
-            <template v-for="(action, index) in actions" :key="index">
+            <template v-for="(action, index) in taskStore.actionsMenu" :key="index">
               <v-divider v-if="action.divider" class="mt-1"></v-divider>
 
               <v-list-item
@@ -68,7 +68,7 @@
 
               <v-list-item
                 v-else
-                @click=" if (action.title == 'Excluir'){dialogExcluir = true};"
+                @click=" if (action.title == 'Excluir'){dialogExcluir = true}; if (action.title == 'Editar'){dialogEditar = true};"
                 :base-color="action.color"
                 :title="action.title"
                 class="mt-1 px-3 rounded"
@@ -103,31 +103,36 @@
       </v-list>
     </v-menu>
   </div>
-  <DeleteTask v-model="dialogExcluir" :item="itemSelecionado"></DeleteTask>
+  <DeleteTask v-model="dialogExcluir" :item="item" @excluir="$emit('excluir')"></DeleteTask>
+  <EditTask v-model="dialogEditar" :item="item" @salvar="$emit('salvar', $event)"></EditTask>
+  
 </template>
 
-<script setup>
+<script setup> 
+
+  //  IMPORTS 
   import DeleteTask from '@/components/DeleteTask.vue'
+  import EditTask from '@/components/EditTask.vue'
   import { ref, shallowRef } from 'vue'
+  import {useTaskStore} from '@/stores/task.ts'
+  const taskStore = useTaskStore()
 
+  //  DEFINIÇÕES
+  const props = defineProps({
+    item: Object
+  })
+  defineEmits: (['salvar'] , ['excluir'])
+
+  const dialogEditar = ref(false)
   const dialogExcluir = ref(false)
-  const itemSelecionado = ref(null)
-
   const menu = shallowRef(false)
   const target = shallowRef([0, 0])
   const active = shallowRef(null)
 
-  const actions = [
-    { title: 'Copiar', icon: 'mdi-content-copy', keys: 'cmd+c' },
-    { title: 'Duplicar', icon: 'mdi-content-duplicate', keys: 'cmd+d' },
-    { title: 'Bloquear', icon: 'mdi-lock-outline', keys: 'cmd+shift+l' },
-    { divider: true },
-
-    { title: 'Editar', icon: 'mdi-pencil', keys: 'cmd+shift+e' },
-    { title: 'Excluir', icon: 'mdi-delete-outline', keys: 'Delete', color: 'error' },
-  ]
 
   const items = ['Open', 'Copy link', 'Download']
+
+  // FUNÇÕES
 
   async function onContextMenu (e, index) {
     if (menu.value) {

@@ -3,12 +3,6 @@
     <v-dialog max-width="800" 
     v-model="dialog"
     >
-      <!-- <template v-slot:activator="{ props: activatorProps }">
-        <v-btn
-          v-bind="activatorProps"
-          
-        ></v-btn> -->
-      <!-- </template> -->
 
       <template v-slot:default="{ isActive }">
         <v-card title="Excluir Tarefa" class="pa-4">
@@ -30,7 +24,7 @@
               color="surface-variant"
               text="Excluir"
               variant="flat"
-              @click="isActive.value = true"
+              @click="confirmar"
             ></v-btn>
           </v-card-actions>
         </v-card>
@@ -40,7 +34,17 @@
 </template>
 
 <script setup>
+
+    // DEFINIÇÕES
     const dialog = defineModel()
+    const emit = defineEmits(['excluir'])
+
+    //FUNÇÕES
+
+    const confirmar = () => {
+     emit('excluir')
+      dialog.value = false
+    }
 </script>
 
 <style scoped>
