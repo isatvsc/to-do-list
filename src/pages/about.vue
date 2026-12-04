@@ -4,7 +4,7 @@
     <v-divider></v-divider>
   </div>
   <div></div>
-  <v-container>
+  <v-container justify="center">
   <v-row>
     <v-col
       v-for="(item, index) in items"
