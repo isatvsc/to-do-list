@@ -23,7 +23,7 @@
         select-strategy="leaf"
         >
         
-        <v-list-subheader>Geral</v-list-subheader>
+        <v-list-subheader>Tarefas</v-list-subheader>
         <v-list-item
             v-for="item in taskStore.tasks"
             :key="item.id"

@@ -1,48 +1,88 @@
-README
- · MD
-Vuetify Project
+# Vuetify Project
 
-Projeto de estudo feito com Vue 3 e Vuetify, com foco em gerenciamento de tarefas. Ele reúne menu lateral, navegação entre páginas e um menu de ações com confirmação antes de excluir.
+Projeto de estudo desenvolvido com **Vue 3** e **Vuetify**, com foco na criação de uma interface para gerenciamento de tarefas.
 
-Tecnologias
-Vue 3
-Vuetify
-Vue Router
-TypeScript
-Vite
-Funcionalidades
-Menu lateral que abre e fecha pelo botão da barra superior
-Navegação entre páginas (Início, Home e About) usando rotas
-Menu de ações por item (Copiar, Duplicar, Bloquear, Editar e Excluir)
-Janela de confirmação (dialog) ao clicar em "Excluir"
-Como rodar o projeto
+O projeto reúne navegação entre páginas, menu lateral, menus de ações por tarefa e janelas de confirmação.
 
-Você precisa ter o Node.js instalado.
+## Tecnologias utilizadas
 
-Clone o repositório:
-bash
+- Vue 3
+- Vuetify
+- Vue Router
+- TypeScript
+- Vite
+
+## Funcionalidades
+
+- [x] Menu lateral que abre e fecha pelo botão da barra superior.
+- [x] Navegação entre páginas (Início, Home e About) utilizando rotas.
+- [x] Menu de ações por tarefa:
+  - Copiar
+  - Duplicar
+  - Bloquear
+  - Editar
+  - Excluir
+- [x] Janela de confirmação (_Dialog_) ao selecionar a opção "Excluir".
+- [x] Remoção de tarefas após confirmação.
+- [x] Implementação das ações Copiar, Duplicar, Bloquear e Editar.
+- [x] Integração da lista de tarefas com dados reais.
+
+## Como executar o projeto
+
+### Pré-requisitos
+
+É necessário ter o [Node.js](https://nodejs.org/) instalado.
+
+### Instalação
+
+**1. Clone o repositório:**
+
+```bash
 git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-Entre na pasta do projeto:
-bash
+```
+
+**2. Acesse a pasta do projeto:**
+
+```bash
 cd NOME-DO-REPOSITORIO
-Instale as dependências:
-bash
+```
+
+**3. Instale as dependências:**
+
+```bash
 npm install
-Inicie o projeto:
-bash
+```
+
+**4. Inicie o servidor de desenvolvimento:**
+
+```bash
 npm run dev
-Abra no navegador: http://localhost:3000
-Estrutura de pastas
+```
+
+**5. Acesse o endereço indicado pelo Vite no terminal.**
+
+Normalmente: `http://localhost:5173`
+
+## Estrutura de pastas
+
+```text
 src/
-├── components/   # Componentes reutilizáveis (ListTask, TaskMenu, DeleteTask)
-├── pages/        # Páginas do site (index, home, about)
-├── plugins/      # Configurações de plugins (Vuetify)
-├── router/       # Rotas do projeto
-├── stores/       # Estados globais
-├── styles/       # Estilos
-├── App.vue       # Estrutura principal (menu lateral e barra superior)
-└── main.ts       # Ponto de entrada da aplicação
-Próximos passos
-[ ] Fazer o botão "Excluir" do dialog remover a tarefa de verdade
-[ ] Implementar as ações Copiar, Duplicar, Bloquear e Editar
-[ ] Conectar a lista de tarefas a dados reais
+├── components/
+│   ├── ListTask.vue
+│   ├── TaskMenu.vue
+│   └── DeleteTask.vue
+├── pages/
+│   ├── index.vue
+│   ├── home.vue
+│   └── about.vue
+├── plugins/
+├── router/
+├── stores/
+├── styles/
+├── App.vue
+└── main.ts
+```
+
+---
+
+**Projeto desenvolvido para fins de estudo e prática com Vue 3 e Vuetify.**
