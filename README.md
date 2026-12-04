@@ -17,9 +17,6 @@ O projeto reúne navegação entre páginas, menu lateral, menus de ações por 
 - [x] Menu lateral que abre e fecha pelo botão da barra superior.
 - [x] Navegação entre páginas (Início, Home e About) utilizando rotas.
 - [x] Menu de ações por tarefa:
-  - Copiar
-  - Duplicar
-  - Bloquear
   - Editar
   - Excluir
 - [x] Janela de confirmação (_Dialog_) ao selecionar a opção "Excluir".
@@ -61,16 +58,20 @@ npm run dev
 
 **5. Acesse o endereço indicado pelo Vite no terminal.**
 
-Normalmente: `http://localhost:5173`
+Normalmente: `http://localhost:3000`
 
 ## Estrutura de pastas
 
 ```text
 src/
 ├── components/
+│   ├── AboutCard.vue
+│   ├── Alert.vue
+│   ├── DeleteTask.vue
+│   ├── EditTask.vue
+│   ├── InicialScreen.vue
 │   ├── ListTask.vue
-│   ├── TaskMenu.vue
-│   └── DeleteTask.vue
+│   └── TaskMenu.vue
 ├── pages/
 │   ├── index.vue
 │   ├── home.vue
